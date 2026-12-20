@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
@@ -7,15 +7,23 @@ import Button from "./ui/Button";
 import { site } from "@/lib/site";
 
 const trust = [
-  { label: "Experienced electricians", icon: Users },
+  { label: "Experienced service technicians", icon: Users },
   { label: "Fast response", icon: Zap },
-  { label: "Quality work", icon: Award },
+  { label: "Quality workmanship", icon: Award },
 ];
 
 const slides = [
   {
     src: "/images/her-3.jpeg",
     alt: "P-FIX electrician testing a distribution board in a Dubai home",
+  },
+  {
+    src: "/images/paint-1.jpeg",
+    alt: "P-FIX technician painting an interior wall",
+  },
+  {
+    src: "/images/plumb-1.jpeg",
+    alt: "P-FIX plumber repairing a bathroom sink",
   },
   {
     src: "/images/her-4.jpeg",
@@ -26,8 +34,16 @@ const slides = [
     alt: "P-FIX electrician installing a crystal chandelier",
   },
   {
+    src: "/images/paint-2.jpeg",
+    alt: "P-FIX technician painting an interior wall",
+  },
+  {
     src: "/images/her-6.jpeg",
     alt: "P-FIX electrician wiring a pendant light",
+  },
+  {
+    src: "/images/plumb-2.jpeg",
+    alt: "P-FIX plumber repairing a pipe",
   },
   {
     src: "/images/her-7.jpeg",
@@ -54,8 +70,6 @@ export default function Hero() {
 
   return (
     <section
-      id="home"
-      aria-labelledby="hero-title"
       className="relative isolate overflow-hidden border-b border-line"
     >
       <div className="absolute inset-0 -z-10 bg-black" aria-hidden="true">
@@ -81,18 +95,14 @@ export default function Hero() {
             id="hero-title"
             className="text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl"
           >
-            Reliable Electrician Services{" "}
+            Reliable Electrician & Home Services{" "}
             <span className="text-[#c8102e]">Across Dubai</span>
           </h1>
           <p className="mt-3 text-lg font-semibold text-white">
             Professional Electrical Repair, Installation & Maintenance Services.
-            <br /> EV Car Charger, Electric Geyser, Chandelier & Light Installation.
+            <br /> EV Car Charger,Chandelier & Light Installation.<br /> Wall Painting, Plumbing & Home Maintenance Services.
           </p>
-          <p className="mt-4 max-w-xl text-[17px] leading-relaxed text-white/80">
-            From faulty wiring and power trips to a dead socket or a tripping
-            breaker, our electricians arrive on time, diagnose the problem and
-            provide a clear price before work begins.
-          </p>
+          <p className="mt-4 max-w-xl text-[17px] leading-relaxed text-white/80">For electrical faults, wall painting, plumbing repairs and home maintenance, our team arrives on time, confirms the work needed and gives you a clear price before work begins.</p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Button href="#contact" variant="red">
@@ -150,3 +160,5 @@ export default function Hero() {
     </section>
   );
 }
+
+

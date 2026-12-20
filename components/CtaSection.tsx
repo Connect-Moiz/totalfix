@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { Phone, MessageCircle } from "lucide-react";
 import Button from "./ui/Button";
 import { site } from "@/lib/site";
@@ -31,14 +31,8 @@ export default function CtaSection() {
             <h2
               id="cta-title"
               className="text-2xl font-bold tracking-tight sm:text-3xl lg:text-4xl"
-            >
-              Need an Electrician in Dubai? We’re Here to Help.
-            </h2>
-            <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-white/90 sm:text-lg">
-              Call or WhatsApp us to tell us what you need. We’ll discuss the
-              job, confirm a convenient time, and arrange the service that suits
-              your needs.
-            </p>
+            >Need a Technician in Dubai? Our Team Is Ready to Help.</h2>
+            <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-white/90 sm:text-lg">Call or WhatsApp us about electrical work, wall painting, plumbing or home maintenance. We will discuss what you need, confirm the scope and arrange a convenient time.</p>
             <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
               <Button
                 href={site.phoneHref}
@@ -84,3 +78,4 @@ export default function CtaSection() {
     </section>
   );
 }
+

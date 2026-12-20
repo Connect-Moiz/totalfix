@@ -1,9 +1,9 @@
-import { Award, CalendarCheck, Wrench, Headphones } from "lucide-react";
+﻿import { Award, CalendarCheck, Wrench, Headphones } from "lucide-react";
 
 const points = [
   {
     title: "Experience",
-    text: "Our electricians have years of hands-on work in Dubai homes and buildings.",
+    text: "Our team brings practical experience to electrical, painting, plumbing and home maintenance jobs.",
     icon: Award,
   },
   {
@@ -13,7 +13,7 @@ const points = [
   },
   {
     title: "Professional workmanship",
-    text: "Correct parts, tidy wiring and testing before we call a job done.",
+    text: "Careful preparation, suitable materials and attention to detail on every job.",
     icon: Wrench,
   },
   {
@@ -38,16 +38,8 @@ export default function About() {
           >
             About <span className="text-[#c8102e]">P-FIX</span>
           </h2>
-          <p className="mt-4 text-[14px] font-semibold leading-relaxed text-[#141414] sm:text-[18px]">
-            P-FIX Technical Services provides professional electrician services
-            in Dubai. We cover fault finding, wiring, DB panels, lighting, EV
-            charger and geyser installation, so one call handles the electrical
-            needs of your home or office.
-          </p>
-          <p className="mt-4 text-[15px] font-medium leading-relaxed text-muted sm:text-[16px]">
-            We keep things simple: explain the problem honestly, agree the price
-            up front, and do the work safely and properly.
-          </p>
+          <p className="mt-4 text-[14px] font-semibold leading-relaxed text-[#141414] sm:text-[18px]">P-FIX Technical Services helps homes and businesses across Dubai with electrical repairs and installations, wall painting, plumbing and general home maintenance. From a lighting upgrade to a fresh wall finish or a leaking tap, one team can help with the work your property needs.</p>
+          <p className="mt-4 text-[15px] font-medium leading-relaxed text-muted sm:text-[16px]">We keep things simple: understand the job, explain the options, agree the price up front, and complete the work safely and carefully.</p>
         </div>
 
         <dl className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -76,3 +68,4 @@ export default function About() {
     </section>
   );
 }
+

@@ -1,7 +1,8 @@
-import TopBar from "@/components/TopBar";
+﻿import TopBar from "@/components/TopBar";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
+import PaintingPlumbingServices from "@/components/Painting$PlumbingServices";
 import WhyChoose from "@/components/WhyChoose";
 import HowItWorks from "@/components/HowItWorks";
 import Areas from "@/components/Areas";
@@ -12,10 +13,21 @@ import { site } from "@/lib/site";
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Electrician",
+  "@type": "HomeAndConstructionBusiness",
   name: site.fullName,
   url: site.url,
   telephone: site.phone,
+  description: "Electrical, wall painting, plumbing and home maintenance services across Dubai.",
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Technical and Home Maintenance Services",
+    itemListElement: [
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Electrical Services" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Wall Painting" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Plumbing Services" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Home Maintenance" } },
+    ],
+  },
   areaServed: { "@type": "City", name: "Dubai" },
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
@@ -38,6 +50,7 @@ export default function Home() {
       <main id="main">
         <Hero />
         <Services />
+        <PaintingPlumbingServices />
         <WhyChoose />
         <HowItWorks />
         <Areas />

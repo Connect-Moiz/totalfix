@@ -27,8 +27,10 @@ export default function Footer() {
               className="h-17 w-auto object-contain"
             />
           </Link>
-          <p className="mt-3 sm:pl-0 md:pl-2 lg:pl-5 text-sm leading-relaxed text-white/90">
-            Professional Electrician Services in Dubai. <br />EV Car Charger, Electric Geyser, Chandelier & Light Installation, Wiring and Repairs.
+          <p className="mt-1 sm:pl-0 md:pl-2 lg:pl-5 text-sm leading-relaxed text-white/90">
+            Professional Electrical Repair, <br />Installation & Maintenance Services.
+EV Car Charger, Electric Geyser, Chandelier & Light Installation.
+Wall Painting, Plumbing & Home Maintenance Services.
           </p>
         </div>
 

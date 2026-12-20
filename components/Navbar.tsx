@@ -22,7 +22,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-40 border-b border-line bg-white/95 shadow-sm backdrop-blur">
       <nav
         aria-label="Main"
-        className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:h-24 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:px-8"
+        className="mx-auto flex h-17 max-w-7xl items-center justify-between px-4 sm:px-6 lg:h-21 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:px-8"
       >
         <Link
           href="/"
@@ -39,12 +39,12 @@ export default function Navbar() {
           />
         </Link>
 
-        <ul className="hidden items-center justify-center gap-1 lg:flex">
+        <ul className="hidden items-center justify-center gap-0.5 lg:flex">
           {navLinks.map((l) => (
             <li key={l.href}>
               <a
                 href={l.href}
-                className="group relative block px-4 py-2 text-[18px] font-semibold text-ink transition-colors hover:text-green"
+                className="group relative block px-4 py-2 text-[17px] font-semibold text-ink transition-colors hover:text-green"
               >
                 {l.label}
                 <span className="absolute inset-x-4 -bottom-0.5 h-0.5 origin-left scale-x-0 rounded-full bg-green transition-transform duration-200 group-hover:scale-x-100" />

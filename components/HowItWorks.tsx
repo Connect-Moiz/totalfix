@@ -2,7 +2,7 @@ import { steps } from "@/lib/site";
 
 export default function HowItWorks() {
   return (
-    <section aria-labelledby="how-title" className="py-14 md:py-20">
+    <section id="how-it-works" aria-labelledby="how-title" className="py-14 md:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
           <h2

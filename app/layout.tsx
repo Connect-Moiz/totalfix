@@ -1,19 +1,20 @@
-import type { Metadata, Viewport } from "next";
+﻿import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import "./globals.css";
 import { site } from "@/lib/site";
 import FloatingContact from "@/components/FloatingContact";
+import ServicesImagePopup from "@/components/ServicesImagePopup";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: "Electrician in Dubai | P-FIX Technical Services",
+  title: "Electrician & Home Services in Dubai | P-FIX Technical Services",
   description:
-    "Reliable electrician services across Dubai: fault finding, wiring, DB panels, switches and sockets, lighting, chandeliers, EV car chargers and electric geysers. Fast response, transparent pricing.",
+    "Reliable electrical, wall painting, plumbing and home maintenance services across Dubai. From electrical repairs and installations to fresh wall finishes and plumbing fixes, with clear pricing before work begins.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Electrician in Dubai | P-FIX Technical Services",
+    title: "Electrician & Home Services in Dubai | P-FIX Technical Services",
     description:
-      "Fast, reliable electrician services across Dubai with clear pricing before work begins.",
+      "Electrical, wall painting, plumbing and home maintenance services across Dubai, delivered by the P-FIX Technical Services team with clear pricing.",
     url: "/",
     siteName: "P-FIX Technical Services",
     type: "website",
@@ -47,7 +48,12 @@ export default function RootLayout({
           `}
         </Script>
       </head>
-      <body className="font-sans antialiased">{children}<FloatingContact /></body>
+      <body className="font-sans antialiased">{children}<FloatingContact /><ServicesImagePopup /></body>
     </html>
   );
 }
+
+
+
+
+

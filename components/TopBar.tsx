@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 export default function TopBar() {
   return (
-    <div className="bg-green text-white">
+    <div className="bg-green text-white" id="home" aria-labelledby="hero-title">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2 text-xs sm:px-6 sm:text-sm lg:px-8">
         <p className="flex items-center gap-1.5">
           <MapPin className="h-4 w-4 shrink-0" aria-hidden="true" />

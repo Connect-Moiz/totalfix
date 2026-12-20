@@ -1,4 +1,4 @@
-import {
+﻿import {
   Zap, PlugZap, Lightbulb, SearchCheck, CircuitBoard, Sparkles, BatteryCharging, Heater,
   UserCheck, Clock, BadgeCheck, Receipt, ShieldCheck, ThumbsUp,
   Phone, FileText, CalendarCheck, CheckCircle2,
@@ -22,8 +22,9 @@ export const site = {
 export const navLinks = [
   { label: "Home", href: "#home" },
   { label: "Services", href: "#services" },
+  { label: "More Home Services", href: "#more-services" },
   { label: "About Us", href: "#about" },
-  { label: "Areas We Serve", href: "#areas" },
+  // { label: "How It Works", href: "#how-it-works" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -41,33 +42,37 @@ export const services: Service[] = [
 ];
 
 export const footer = [
+    { title: "Home Services Across Dubai", href: "#contact" },
   { title: "Electrical Fault Finding", href: "#contact" },
-  { title: "Rewiring & Upgrades", href: "#contact" },
-  { title: "DB Panel & Breakers", href: "#contact" },
+  { title: "Wall Painting", href: "#contact" },
+  { title: "Plumbing Services", href: "#contact" },
   { title: "Switch & Socket Repair", href: "#contact" },
   { title: "Light Fixture Installation", href: "#contact" },
   { title: "Chandelier Installation", href: "#contact" },
   { title: "EV Car Charger Installation", href: "#contact" },
-  { title: "Electric Geyser Installation", href: "#contact" },
+  { title: "DB Panel & Breakers", href: "#contact" },
 ];
 
 export const reasons = [
-  { title: "Experienced electricians", description: "Trained professionals who trace the fault before they quote.", icon: UserCheck },
-  { title: "Fast response", description: "Same-day visits across Dubai for urgent electrical faults, with a clear arrival window.", icon: Clock },
-  { title: "Quality workmanship", description: "Proper cables, correctly rated parts and every circuit tested before we leave.", icon: BadgeCheck },
-  { title: "Transparent pricing", description: "You approve the price before work starts. No hidden call-out or add-on charges.", icon: Receipt },
-  { title: "Safe & reliable", description: "We turn up when we say we will, work safely and stand behind every repair.", icon: ShieldCheck },
-  { title: "Customer satisfaction", description: "We follow up after every job and return to fix anything that isn't right.", icon: ThumbsUp },
+  { title: "Experienced service technicians", description: "Our team listens to the issue, checks the work needed and explains the service before starting.", icon: UserCheck },
+  { title: "Fast response", description: "Convenient appointments across Dubai for electrical, painting, plumbing and home maintenance requests.", icon: Clock },
+  { title: "Quality workmanship", description: "Careful workmanship, suitable materials and a tidy finish across every service.", icon: BadgeCheck },
+  { title: "Transparent pricing", description: "We explain the scope and agree the price with you before work begins.", icon: Receipt },
+  { title: "Safe & reliable", description: "We respect your home, keep you informed and take care to complete the agreed work properly.", icon: ShieldCheck },
+  { title: "Customer satisfaction", description: "We follow up after the job and want you to be happy with the completed service.", icon: ThumbsUp },
 ];
 
 export const steps = [
-  { title: "Contact us", description: "Call, WhatsApp or send a request. Tell us what needs fixing.", icon: Phone },
-  { title: "Get a quote", description: "We confirm the scope and give you a clear price.", icon: FileText },
-  { title: "Electrician visits", description: "An electrician arrives at the agreed time with the right tools.", icon: CalendarCheck },
-  { title: "Job completed", description: "We finish the work, test the circuit and clean up.", icon: CheckCircle2 },
+  { title: "Contact us", description: "Call, WhatsApp or send a request. Tell us whether you need electrical work, painting, plumbing or home maintenance.", icon: Phone },
+  { title: "Get a quote", description: "We confirm the job details and give you a clear price before work starts.", icon: FileText },
+  { title: "Technician visits", description: "The right technician arrives at the agreed time with the tools for the job.", icon: CalendarCheck },
+  { title: "Job completed", description: "We complete the agreed work, check the result and leave the area tidy.", icon: CheckCircle2 },
 ];
 
 export const areas = [
   "Dubai Marina", "Downtown Dubai", "Business Bay", "Jumeirah", "JVC", "Al Barsha",
   "Dubai Hills", "Arjan", "Al Furjan", "Al Nahda", "Mirdif","Dubai Harbour","Emirates Hills","Jumeirah Park","Jumeirah Islands","Jebel Ali","Dubai Internet City","Dubai Media City","Motor City","Town Square Dubai","Arabian Ranches","Dubai Festival City","Dubai Creek Harbour","Ras Al Khor","Nad Al Sheba","Dubai Silicon Oasis","International City","Al Warqa","Al Quoz","Muhaisnah",
 ];
+
+
+
